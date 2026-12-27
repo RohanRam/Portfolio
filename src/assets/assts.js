@@ -22,9 +22,10 @@ import react from './react.svg'
 import redux from './Redux.svg'
 import vercel from './Vercel.svg'
 import amd from './AmdoxLogo.png'
+import wgt from './wrapgit.png'
 
 
-export const assts ={
+export const assts = {
 
     Andro,
     Ang,
@@ -50,5 +51,6 @@ export const assts ={
     redux,
     vercel,
     amd,
+    wgt
 
 }

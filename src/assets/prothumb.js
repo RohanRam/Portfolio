@@ -6,18 +6,21 @@ import lady from './lady.png'
 import travel from './travel.png'
 import iphone from './3d.png'
 import res from './resume.png'
+import wgt from './wrapgit.png'
+
 
 
 export const thumb = {
 
-profair,
-imagify,
-login,
-ecart,
-lady,
-travel,
-iphone,
-res,
+    profair,
+    imagify,
+    login,
+    ecart,
+    lady,
+    travel,
+    iphone,
+    res,
+    wgt
 
 
 }
