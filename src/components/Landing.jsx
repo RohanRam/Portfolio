@@ -7,6 +7,7 @@ import About from './About';
 import Exp from './Exp';
 import Skill from './Skill';
 import Education from './Education';
+import OpenSource from './OpenSource';
 import Projects from './Projects';
 import Tech from './Tech';
 import ContactForm from './ContactForm';
@@ -105,7 +106,7 @@ function Landing() {
 
                 {/* Scrollable Right Section */}
                 <div className="col-7 scrollable-content">
-                    {[About, Exp, Tech, Skill, Projects, Education, Certificate].map((Component, index) => (
+                    {[About, Exp, Tech, Skill, Projects, OpenSource, Education, Certificate].map((Component, index) => (
                         <motion.div
                             key={index}
                             initial="hidden"

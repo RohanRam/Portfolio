@@ -655,3 +655,122 @@
     white-space: nowrap;
     flex-shrink: 0;
 }
+
+/* ── Open Source Contributions (borderless ledger) ── */
+
+.oss-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.oss-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px 2px;
+    border-bottom: 1px solid #dedede;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.2s ease;
+}
+
+.oss-row:hover {
+    border-bottom-color: #1a1a1a;
+    color: inherit;
+}
+
+.oss-row:hover .oss-repo {
+    color: orangered;
+}
+
+.oss-row:hover .oss-arrow {
+    color: orangered;
+    transform: rotate(45deg) translateY(-3px);
+}
+
+.oss-glyph {
+    font-size: 18px;
+    line-height: 1.3;
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+.oss-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.oss-top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.oss-repo {
+    font-size: 12px;
+    font-weight: 600;
+    color: #444;
+    letter-spacing: 0.01em;
+    transition: color 0.2s ease;
+}
+
+.oss-status {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.oss-status::before {
+    content: "· ";
+    color: #aaa;
+}
+
+.oss-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin: 3px 0 0;
+    line-height: 1.35;
+}
+
+.oss-desc {
+    font-size: 13px;
+    color: #666;
+    margin: 3px 0 0;
+    line-height: 1.45;
+}
+
+.oss-side {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+    padding-top: 2px;
+}
+
+.oss-date {
+    font-size: 12px;
+    color: #777;
+    white-space: nowrap;
+}
+
+.oss-arrow {
+    font-size: 18px;
+    color: #999;
+    transform: rotate(45deg);
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+@media (max-width: 480px) {
+    .oss-row {
+        flex-wrap: wrap;
+    }
+
+    .oss-side {
+        width: 100%;
+        justify-content: space-between;
+        padding-left: 30px;
+        padding-top: 0;
+    }
+}
