@@ -55,7 +55,7 @@ function About() {
         <>
             <div className="about-section">
                 <h3>About</h3>
-                <p>I am Rohan Ram, a minimilist Web Designer & Developer. My expertise lies at  intersection of visual design , technical implementation and attention to detail.</p>
+                <p>I am Rohan Ram, a minimalist Web Designer &amp; Developer. My expertise lies at the intersection of visual design, technical implementation, and attention to detail.</p>
                 <p> I have contributed to building scalable applications, mentoring interns, and optimizing system workflows. Constantly learning and adapting, I thrive on solving complex problems and delivering high-quality solutions.</p>
             </div>
         </>
